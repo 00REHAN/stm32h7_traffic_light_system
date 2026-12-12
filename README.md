@@ -6,11 +6,11 @@ A four-lane embedded traffic-control prototype built on the **NUCLEO-H7A3ZI-Q**,
 
 **ARM Cortex-M7 · Register-level C · ADC · GPIO · SysTick · EXTI · Software I²C**
 
-![Completed four-lane traffic-control prototype with STM32 board, breadboards, LEDs, and LCD](docs/images/hardware-prototype.png)
+![Completed four-lane traffic-control prototype with STM32 board, breadboards, LEDs, and LCD](docs/images/hardware-prototype.webp)
 
 *Completed hardware prototype, reproduced from Figure 2 of the final project report.*
 
-[Final project report](docs/PROJECT_REPORT.pdf) · [Hardware wiring notes](docs/HARDWARE.md) · [Detailed firmware behavior](docs/BEHAVIOR.md)
+[Hardware wiring notes](docs/HARDWARE.md) · [Detailed firmware behavior](docs/BEHAVIOR.md)
 
 ## Overview
 
@@ -35,7 +35,7 @@ UART event logging is described in the report's objectives and methodology. The 
 
 ## System architecture
 
-![System block diagram showing traffic-density inputs, emergency and pedestrian inputs, the ARM controller, and signal/display outputs](docs/images/system-block-diagram.png)
+![System block diagram showing traffic-density inputs, emergency and pedestrian inputs, the ARM controller, and signal/display outputs](docs/images/system-block-diagram.webp)
 
 *Figure 1 from the final report. Optional peripherals shown in the diagram are architectural possibilities, not a claim that they are enabled in the uploaded firmware.*
 
@@ -200,8 +200,7 @@ The report demonstrates functional integration, but does not provide numerical c
 | `stm32h7_traffic_light_system.launch` | ST-LINK launch configuration |
 | `STM32H7A3ZITXQ_FLASH.ld` | Linker script selected by Debug and Release |
 | `STM32H7A3ZITXQ_RAM.ld` | Alternative RAM linker script |
-| `docs/images/` | Original images extracted from the final report |
-| `docs/PROJECT_REPORT.pdf` | Complete final report |
+| `docs/images/` | Prototype photograph and system block diagram |
 | `docs/HARDWARE.md` | Hardware interface notes |
 | `docs/BEHAVIOR.md` | Firmware details and a proposed hardware validation checklist |
 
@@ -249,25 +248,13 @@ This is an educational tabletop prototype. The report proposes the following ext
 
 For this source snapshot, completing and validating startup initialization and implementing the report-described UART event logging are additional practical follow-ups. The software-I²C write routine currently does not check LCD acknowledgement responses.
 
-## Team and academic context
+## Academic context
 
-**Microprocessor Lab Mini Project · November 2026**  
-Department of Electronics and Communication Engineering  
-Manipal Institute of Technology, Manipal, Karnataka, India
+Built as a Microprocessor Lab mini project at Manipal Institute of Technology in November 2026.
 
-| Contributor | Section / roll number |
-| --- | --- |
-| Ashish Bhagwat | C-51 |
-| Palak Joshi | C-52 |
-| Mohammed Rehan Saleem | C-53 |
+## References
 
-![Manipal Institute of Technology institutional banner reproduced from the report](docs/images/institute-logo.png)
-
-## Report and references
-
-The [complete final report](docs/PROJECT_REPORT.pdf) contains the introduction, literature review, methodology, component selection, functional results, conclusions, future scope, and bibliography. Figures reproduced here are extracted directly from that report.
-
-References listed in the report:
+References listed in the academic project report:
 
 1. A. Agrahari et al., “Artificial Intelligence-Based Adaptive Traffic Signal Control System: A Comprehensive Review,” *Electronics*, vol. 13, no. 19, article 3875, 2024. DOI: `10.3390/electronics13193875`.
 2. M. Miletić et al., “A Review of Reinforcement Learning Applications in Adaptive Traffic Signal Control,” *IET Intelligent Transport Systems*, vol. 16, no. 10, pp. 1269–1285, 2022. DOI: `10.1049/itr2.12208`.
@@ -275,15 +262,6 @@ References listed in the report:
 4. Federal Highway Administration, *Signalized Intersections: Informational Guide*, FHWA-SA-13-027, 2013.
 5. STMicroelectronics, *STM32H7A3ZI: Arm Cortex-M7 32-bit MCU—Datasheet and Technical Documentation*.
 
-<details>
-<summary>Academic appendix: originality-report image</summary>
-
-The image below is reproduced from the report's academic appendix. It is separate from the project's engineering test results.
-
-![Originality-report screenshot supplied in the academic report](docs/images/originality-report.png)
-
-</details>
-
 ## Third-party notices
 
-Vendor sources retain their original copyright notices and license files under `Drivers/`. No new license has been assigned to the application code. The institutional banner and academic images are reproduced from the submitted report for project documentation.
+Vendor sources retain their original copyright notices and license files under `Drivers/`. No new license has been assigned to the application code. The prototype photograph and system block diagram are reproduced from the academic project report.
